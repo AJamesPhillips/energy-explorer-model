@@ -1,0 +1,26 @@
+{
+  "name": "energy-explorer-model",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "check_types": "tsc --noEmit",
+    "demo": "tsx src/demo.ts",
+    "test": "mocha"
+  },
+  "dependencies": {
+    "d3-geo": "3.1.1",
+    "h3-js": "4.5.0",
+    "highs": "1.15.4"
+  },
+  "devDependencies": {
+    "@types/chai": "5.2.2",
+    "@types/d3-geo": "3.1.0",
+    "@types/mocha": "10.0.10",
+    "@types/node": "26.6.11",
+    "chai": "5.2.1",
+    "mocha": "11.7.1",
+    "tsx": "4.20.3",
+    "typescript": "7.0.2"
+  }
+}

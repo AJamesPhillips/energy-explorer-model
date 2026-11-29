@@ -1,0 +1,8 @@
+import { load_data } from "../fetch"
+import { HourlyElectricalDemandArray, parse_electrical_demand_csv } from "./parse_electrical_demand_csv"
+
+
+export function load_UK_demand_GW_2018(): Promise<HourlyElectricalDemandArray>
+{
+    return load_data("power_demand/uk/2018_hourly_demand_GW.csv", parse_electrical_demand_csv)
+}

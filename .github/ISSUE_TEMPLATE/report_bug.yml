@@ -1,0 +1,11 @@
+name: "🐛 Report a bug"
+description: Highlight a potential problem with the model.
+title: "[BUG] "
+labels: [bug]
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Please provide more details.
+      placeholder: When I did XYZ action in the model with ABC scenario I noticed IJK attribute had the wrong number.  Here's the example / code for a failing test case...

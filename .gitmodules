@@ -1,0 +1,3 @@
+[submodule "lib/wikisim-core"]
+	path = lib/wikisim-core
+	url = git@github.com:wikisim/wikisim-core.git

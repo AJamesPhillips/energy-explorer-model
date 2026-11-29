@@ -1,0 +1,3 @@
+
+
+export const SCORE_SHORTAGE_MULTIPLIER = 10
