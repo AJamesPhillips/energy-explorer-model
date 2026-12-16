@@ -1,0 +1,443 @@
+[
+  {
+    "h3_cell_id": "851821c3fffffff",
+    "dominant_type": "woodland",
+    "cumulative_percentage": 29043,
+    "suburban_cumulative_percentage": 68,
+    "urban_cumulative_percentage": 2
+  },
+  {
+    "h3_cell_id": "85182183fffffff",
+    "dominant_type": "woodland",
+    "cumulative_percentage": 27725,
+    "suburban_cumulative_percentage": 175,
+    "urban_cumulative_percentage": 38
+  },
+  {
+    "h3_cell_id": "851952d7fffffff",
+    "dominant_type": "suburban",
+    "cumulative_percentage": 27200,
+    "suburban_cumulative_percentage": 5042,
+    "urban_cumulative_percentage": 3165
+  },
+  {
+    "h3_cell_id": "8519529bfffffff",
+    "dominant_type": "suburban",
+    "cumulative_percentage": 27021,
+    "suburban_cumulative_percentage": 4303,
+    "urban_cumulative_percentage": 1052
+  },
+  {
+    "h3_cell_id": "8518256ffffffff",
+    "dominant_type": "wetland",
+    "cumulative_percentage": 26405,
+    "suburban_cumulative_percentage": 143,
+    "urban_cumulative_percentage": 15
+  },
+  {
+    "h3_cell_id": "85182517fffffff",
+    "dominant_type": "arable",
+    "cumulative_percentage": 24467,
+    "suburban_cumulative_percentage": 709,
+    "urban_cumulative_percentage": 126
+  },
+  {
+    "h3_cell_id": "8519564ffffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 24101,
+    "suburban_cumulative_percentage": 94,
+    "urban_cumulative_percentage": 6
+  },
+  {
+    "h3_cell_id": "85182523fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 23725,
+    "suburban_cumulative_percentage": 178,
+    "urban_cumulative_percentage": 32
+  },
+  {
+    "h3_cell_id": "85182577fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 23603,
+    "suburban_cumulative_percentage": 241,
+    "urban_cumulative_percentage": 41
+  },
+  {
+    "h3_cell_id": "851952cbfffffff",
+    "dominant_type": "inland_water",
+    "cumulative_percentage": 23535,
+    "suburban_cumulative_percentage": 191,
+    "urban_cumulative_percentage": 41
+  },
+  {
+    "h3_cell_id": "85195247fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 23487,
+    "suburban_cumulative_percentage": 1032,
+    "urban_cumulative_percentage": 280
+  },
+  {
+    "h3_cell_id": "85195243fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 23328,
+    "suburban_cumulative_percentage": 965,
+    "urban_cumulative_percentage": 138
+  },
+  {
+    "h3_cell_id": "85182193fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 23263,
+    "suburban_cumulative_percentage": 290,
+    "urban_cumulative_percentage": 27
+  },
+  {
+    "h3_cell_id": "8519528ffffffff",
+    "dominant_type": "arable",
+    "cumulative_percentage": 23225,
+    "suburban_cumulative_percentage": 701,
+    "urban_cumulative_percentage": 175
+  },
+  {
+    "h3_cell_id": "85195257fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 23173,
+    "suburban_cumulative_percentage": 776,
+    "urban_cumulative_percentage": 71
+  },
+  {
+    "h3_cell_id": "8519521bfffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 23153,
+    "suburban_cumulative_percentage": 586,
+    "urban_cumulative_percentage": 77
+  },
+  {
+    "h3_cell_id": "8518253bfffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 23148,
+    "suburban_cumulative_percentage": 42,
+    "urban_cumulative_percentage": 1
+  },
+  {
+    "h3_cell_id": "8518218bfffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 23101,
+    "suburban_cumulative_percentage": 957,
+    "urban_cumulative_percentage": 156
+  },
+  {
+    "h3_cell_id": "851952c7fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 23092,
+    "suburban_cumulative_percentage": 2320,
+    "urban_cumulative_percentage": 356
+  },
+  {
+    "h3_cell_id": "85195283fffffff",
+    "dominant_type": "inland_water",
+    "cumulative_percentage": 23074,
+    "suburban_cumulative_percentage": 253,
+    "urban_cumulative_percentage": 125
+  },
+  {
+    "h3_cell_id": "851952cffffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 23055,
+    "suburban_cumulative_percentage": 2787,
+    "urban_cumulative_percentage": 459
+  },
+  {
+    "h3_cell_id": "8518252bfffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 23046,
+    "suburban_cumulative_percentage": 571,
+    "urban_cumulative_percentage": 35
+  },
+  {
+    "h3_cell_id": "851825b7fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 23019,
+    "suburban_cumulative_percentage": 471,
+    "urban_cumulative_percentage": 34
+  },
+  {
+    "h3_cell_id": "851825b3fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 23015,
+    "suburban_cumulative_percentage": 766,
+    "urban_cumulative_percentage": 63
+  },
+  {
+    "h3_cell_id": "85182567fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 23012,
+    "suburban_cumulative_percentage": 917,
+    "urban_cumulative_percentage": 133
+  },
+  {
+    "h3_cell_id": "8518219bfffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22992,
+    "suburban_cumulative_percentage": 233,
+    "urban_cumulative_percentage": 29
+  },
+  {
+    "h3_cell_id": "8518252ffffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22915,
+    "suburban_cumulative_percentage": 285,
+    "urban_cumulative_percentage": 43
+  },
+  {
+    "h3_cell_id": "85182507fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22870,
+    "suburban_cumulative_percentage": 419,
+    "urban_cumulative_percentage": 19
+  },
+  {
+    "h3_cell_id": "8519520bfffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22821,
+    "suburban_cumulative_percentage": 810,
+    "urban_cumulative_percentage": 143
+  },
+  {
+    "h3_cell_id": "85182537fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22802,
+    "suburban_cumulative_percentage": 850,
+    "urban_cumulative_percentage": 144
+  },
+  {
+    "h3_cell_id": "85195253fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22784,
+    "suburban_cumulative_percentage": 1153,
+    "urban_cumulative_percentage": 239
+  },
+  {
+    "h3_cell_id": "8519566bfffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22760,
+    "suburban_cumulative_percentage": 196,
+    "urban_cumulative_percentage": 29
+  },
+  {
+    "h3_cell_id": "85195213fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22741,
+    "suburban_cumulative_percentage": 519,
+    "urban_cumulative_percentage": 88
+  },
+  {
+    "h3_cell_id": "85182527fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22666,
+    "suburban_cumulative_percentage": 1509,
+    "urban_cumulative_percentage": 307
+  },
+  {
+    "h3_cell_id": "85182533fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22657,
+    "suburban_cumulative_percentage": 128,
+    "urban_cumulative_percentage": 40
+  },
+  {
+    "h3_cell_id": "8518250ffffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22639,
+    "suburban_cumulative_percentage": 183,
+    "urban_cumulative_percentage": 31
+  },
+  {
+    "h3_cell_id": "8519528bfffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22611,
+    "suburban_cumulative_percentage": 790,
+    "urban_cumulative_percentage": 127
+  },
+  {
+    "h3_cell_id": "851825affffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22600,
+    "suburban_cumulative_percentage": 1038,
+    "urban_cumulative_percentage": 246
+  },
+  {
+    "h3_cell_id": "8519525bfffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22584,
+    "suburban_cumulative_percentage": 241,
+    "urban_cumulative_percentage": 64
+  },
+  {
+    "h3_cell_id": "851821c7fffffff",
+    "dominant_type": "woodland",
+    "cumulative_percentage": 22523,
+    "suburban_cumulative_percentage": 74,
+    "urban_cumulative_percentage": 11
+  },
+  {
+    "h3_cell_id": "851825abfffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22508,
+    "suburban_cumulative_percentage": 147,
+    "urban_cumulative_percentage": 13
+  },
+  {
+    "h3_cell_id": "851825a7fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22500,
+    "suburban_cumulative_percentage": 1794,
+    "urban_cumulative_percentage": 269
+  },
+  {
+    "h3_cell_id": "851825a3fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22493,
+    "suburban_cumulative_percentage": 453,
+    "urban_cumulative_percentage": 62
+  },
+  {
+    "h3_cell_id": "851825bbfffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22255,
+    "suburban_cumulative_percentage": 666,
+    "urban_cumulative_percentage": 80
+  },
+  {
+    "h3_cell_id": "8518218ffffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 22125,
+    "suburban_cumulative_percentage": 285,
+    "urban_cumulative_percentage": 48
+  },
+  {
+    "h3_cell_id": "85182503fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 21933,
+    "suburban_cumulative_percentage": 1962,
+    "urban_cumulative_percentage": 470
+  },
+  {
+    "h3_cell_id": "851952d3fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 21559,
+    "suburban_cumulative_percentage": 1461,
+    "urban_cumulative_percentage": 298
+  },
+  {
+    "h3_cell_id": "851952dbfffffff",
+    "dominant_type": "inland_water",
+    "cumulative_percentage": 21309,
+    "suburban_cumulative_percentage": 189,
+    "urban_cumulative_percentage": 23
+  },
+  {
+    "h3_cell_id": "851952c3fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 20011,
+    "suburban_cumulative_percentage": 598,
+    "urban_cumulative_percentage": 91
+  },
+  {
+    "h3_cell_id": "85195203fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 19637,
+    "suburban_cumulative_percentage": 401,
+    "urban_cumulative_percentage": 149
+  },
+  {
+    "h3_cell_id": "8519566ffffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 18596,
+    "suburban_cumulative_percentage": 3279,
+    "urban_cumulative_percentage": 614
+  },
+  {
+    "h3_cell_id": "851821d7fffffff",
+    "dominant_type": "woodland",
+    "cumulative_percentage": 18418,
+    "suburban_cumulative_percentage": 389,
+    "urban_cumulative_percentage": 50
+  },
+  {
+    "h3_cell_id": "8519567bfffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 18040,
+    "suburban_cumulative_percentage": 106,
+    "urban_cumulative_percentage": 76
+  },
+  {
+    "h3_cell_id": "8518256bfffffff",
+    "dominant_type": "wetland",
+    "cumulative_percentage": 17108,
+    "suburban_cumulative_percentage": 4,
+    "urban_cumulative_percentage": 0
+  },
+  {
+    "h3_cell_id": "8518258ffffffff",
+    "dominant_type": "woodland",
+    "cumulative_percentage": 15632,
+    "suburban_cumulative_percentage": 131,
+    "urban_cumulative_percentage": 45
+  },
+  {
+    "h3_cell_id": "85182113fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 15065,
+    "suburban_cumulative_percentage": 90,
+    "urban_cumulative_percentage": 56
+  },
+  {
+    "h3_cell_id": "85182563fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 14329,
+    "suburban_cumulative_percentage": 255,
+    "urban_cumulative_percentage": 39
+  },
+  {
+    "h3_cell_id": "8519564bfffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 14030,
+    "suburban_cumulative_percentage": 345,
+    "urban_cumulative_percentage": 39
+  },
+  {
+    "h3_cell_id": "85195663fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 13462,
+    "suburban_cumulative_percentage": 711,
+    "urban_cumulative_percentage": 233
+  },
+  {
+    "h3_cell_id": "8519520ffffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 12958,
+    "suburban_cumulative_percentage": 257,
+    "urban_cumulative_percentage": 91
+  },
+  {
+    "h3_cell_id": "85182587fffffff",
+    "dominant_type": "grassland",
+    "cumulative_percentage": 12900,
+    "suburban_cumulative_percentage": 1215,
+    "urban_cumulative_percentage": 334
+  },
+  {
+    "h3_cell_id": "851821d3fffffff",
+    "dominant_type": "wetland",
+    "cumulative_percentage": 12605,
+    "suburban_cumulative_percentage": 28,
+    "urban_cumulative_percentage": 0
+  },
+  {
+    "h3_cell_id": "85182197fffffff",
+    "dominant_type": "wetland",
+    "cumulative_percentage": 11952,
+    "suburban_cumulative_percentage": 159,
+    "urban_cumulative_percentage": 30
+  }
+]

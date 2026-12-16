@@ -1,4 +1,4 @@
-// Ignore all files to help remind developers to use `git lfs track` for these large CSV files
+// Ignore all files to help remind developers to use `git lfs track <file>` for large files
 *.csv
 *.json
 *.geojson

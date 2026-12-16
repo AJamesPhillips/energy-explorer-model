@@ -43,14 +43,15 @@ HTTP, so no separate server is needed.
 ## 1. Raw data store (`data/`)
 
 The `data/` folder holds data files which have not yet been moved onto a public
-wiki.
+wiki like [WikiSim.org](https://wikisim.org)
 
 Current datasets include UK power demand, power plants, power grid
 (buses, lines and links), land coverage, solar PV and wind turbine capacity,
 and country boundaries.
 
-`*.csv`, `*.json` and `*.geojson` files etc. are ignored by default (see
-[data/.gitignore](./data/.gitignore)) and should be committed using `git lfs track`.
+`*.csv`, `*.json` and `*.geojson` files etc. are ignored by default and should
+be committed using [`git lfs track <file>`](https://git-lfs.com/)
+if they are larger than 1MB or if they will be edited often by adding new columns.
 
 ## 2. Data loading and processing (`src/data/`)
 
