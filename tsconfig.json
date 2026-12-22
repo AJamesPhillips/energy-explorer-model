@@ -6,7 +6,7 @@
     "target": "ES2020",
     "useDefineForClassFields": true,
     "module": "ESNext",
-    "lib": ["ES2021"],
+    "lib": ["ES2021", "DOM"],
     "skipLibCheck": true,
     "typeRoots": [
       "./node_modules/@types"
@@ -22,10 +22,10 @@
 
     /* Linting */
     "strict": true,
+    "noFallthroughCasesInSwitch": true,
     "noUncheckedIndexedAccess": true,
     "noUnusedLocals": true,
-    "noUnusedParameters": true,
-    "noFallthroughCasesInSwitch": true
+    "noUnusedParameters": true
   },
   "include": ["src", "src/demo.ts"]
 }

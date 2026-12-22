@@ -76,7 +76,7 @@ export async function fetch_data<T>(path: string, parse: (response: Response) =>
 
 export function fetch_json<T>(path: string): Promise<T>
 {
-    return fetch_data(path, response => response.json() as Promise<T>)
+    return fetch_data(path, response => response.json())
 }
 
 
