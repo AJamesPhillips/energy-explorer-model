@@ -5,7 +5,7 @@ import { extname, resolve, sep } from "node:path"
 import { fileURLToPath } from "node:url"
 
 
-const DATA_ROOT = resolve(fileURLToPath(new URL("../data", import.meta.url)))
+const DATA_ROOT = resolve(fileURLToPath(new URL("../../data", import.meta.url)))
 const URL_PREFIX = "/data/"
 
 const CONTENT_TYPES: Record<string, string> = {
@@ -27,11 +27,14 @@ export interface DataServer
  * Serves the repo's `data/` folder over HTTP on an ephemeral localhost port,
  * mirroring how a real host would expose it under a path such as `/energy-sim/public/data/`.
  */
+let promised_server: Promise<DataServer> | undefined
 export function start_data_server(): Promise<DataServer>
 {
+    if (promised_server) return promised_server
+
     const server = createServer(handle_request)
 
-    return new Promise((resolve_promise, reject) =>
+    promised_server = new Promise((resolve_promise, reject) =>
     {
         server.once("error", reject)
         server.listen(0, "127.0.0.1", () =>
@@ -43,6 +46,8 @@ export function start_data_server(): Promise<DataServer>
             })
         })
     })
+
+    return promised_server
 }
 
 

@@ -16,6 +16,7 @@ export function configure_data_source({ base_url: url }: { base_url: string }): 
     {
         parsed = undefined
     }
+
     if (!parsed || !url.endsWith("/"))
     {
         throw new Error(`base_url must be an absolute URL ending with "/" but got "${url}"`)
@@ -30,9 +31,10 @@ export function get_data_source_url(path: string): string
     {
         throw new Error("Data source not configured: call configure_data_source() first")
     }
+
     if (path.startsWith("/"))
     {
-        throw new Error(`Data path must be relative to the data source but got "${path}"`)
+        throw new Error(`Data path must be relative to the data source ${base_url} but got "${path}"`)
     }
     return new URL(path, base_url).href
 }
@@ -54,6 +56,7 @@ export async function load_data<T>(path: string, parse: (text: string) => T): Pr
                 return response.text()
             })
             .then(parse)
+
         cache.set(url, promise)
     }
     return promise

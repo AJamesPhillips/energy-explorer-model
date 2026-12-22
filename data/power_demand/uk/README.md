@@ -1,5 +1,5 @@
 
-[2018_hourly_demand_GW.csv is from here](// Data from https://github.com/TheWorldSim/world-sim/blob/main/sims/energy-explorer/Assets/Data/power_demand/PowerDemandUK2018Data.cs#L40)
+[2018_hourly_demand_GW.csv is from here](https://github.com/TheWorldSim/world-sim/blob/main/sims/energy-explorer/Assets/Data/power_demand/PowerDemandUK2018Data.cs#L40)
 
 TODO:
 * Move into TheWorldSim data repo

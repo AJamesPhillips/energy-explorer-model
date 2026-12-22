@@ -10,7 +10,7 @@ const spec = "src/**/*.test.ts"  // all test files
 module.exports = {
     extensions: ["ts"],
     "node-option": ["import=tsx"],
-    require: ["src/test/setup.js"],
+    require: ["src/test_and_dev/setup.js"],
     timeout: 0,
     ...(process.argv.slice(2).some(is_test_file) ? {} : {spec}),
 };

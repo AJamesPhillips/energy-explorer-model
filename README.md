@@ -37,7 +37,7 @@ pnpm demo
 ```
 
 Both the demo and the test suite start a small local server
-([src/serve_data.ts](./src/serve_data.ts)) which serves the `data/` folder over
+([src/test_and_dev/serve_data.ts](./src/test_and_dev/serve_data.ts)) which serves the `data/` folder over
 HTTP, so no separate server is needed.
 
 ## 1. Raw data store (`data/`)
@@ -88,8 +88,7 @@ configure_data_source({ base_url: "https://mysite.com/energy-sim/public/data/" }
 `base_url` must be an absolute URL ending in `/`. Loaders then use paths such as
 `power_demand/uk/2018_hourly_demand_GW.csv`, which resolve to
 `https://mysite.com/energy-sim/public/data/power_demand/uk/2018_hourly_demand_GW.csv`.
-The demo and tests point it at the local server in
-[src/serve_data.ts](./src/serve_data.ts), which serves `data/` under `/data/`.
+
 
 ## 3. Model (`src/model/`)
 

@@ -1,7 +1,7 @@
 // Ensures test suite will fail when a test throws an async error
 
 import { configure_data_source } from "../data/fetch"
-import { start_data_server } from "../serve_data"
+import { start_data_server } from "./serve_data"
 
 process.on("unhandledRejection", (err) =>
 {
