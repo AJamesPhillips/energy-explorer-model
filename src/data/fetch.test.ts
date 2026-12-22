@@ -69,10 +69,10 @@ describe("load_data", () =>
         // A different file from the demand data, so the cached value cannot leak into other tests
         const path = "power_grid/uk/h3r4/buses.csv"
         let parse_count = 0
-        const parse = (text: string) =>
+        const parse = (response: Response) =>
         {
             parse_count += 1
-            return text.length
+            return response.text().then(text => text.length)
         }
 
         const first = await load_data(path, parse)

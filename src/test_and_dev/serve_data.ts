@@ -13,6 +13,7 @@ const CONTENT_TYPES: Record<string, string> = {
     ".json": "application/json; charset=utf-8",
     ".geojson": "application/geo+json; charset=utf-8",
     ".txt": "text/plain; charset=utf-8",
+    ".png": "image/png",
 }
 
 

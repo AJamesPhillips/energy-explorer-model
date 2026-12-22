@@ -4,5 +4,8 @@ import { HourlyElectricalDemandArray, parse_electrical_demand_csv } from "./pars
 
 export function load_UK_demand_GW_2018(): Promise<HourlyElectricalDemandArray>
 {
-    return load_data("power_demand/uk/2018_hourly_demand_GW.csv", parse_electrical_demand_csv)
+    return load_data("power_demand/uk/2018_hourly_demand_GW.csv", response =>
+    {
+        return response.text().then(parse_electrical_demand_csv)
+    })
 }

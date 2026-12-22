@@ -25,10 +25,15 @@ export interface LandH3Cell
 }
 async function process_land_coverage(data_path: string): Promise<LandH3Cell[]>
 {
-    return load_data(data_path, text => (JSON.parse(text) as RawLandH3Cell[]).map(e => ({
-        h3h5_id: e.h3_cell_id,
-        type: e.dominant_type
-    })))
+    function destructure_parsed_json(parsed_json: unknown): LandH3Cell[]
+    {
+        return (parsed_json as RawLandH3Cell[]).map(e => ({
+            h3h5_id: e.h3_cell_id,
+            type: e.dominant_type
+        }))
+    }
+
+    return load_data(data_path, response => response.json().then(destructure_parsed_json))
 }
 
 export type SimplifiedLandAreaType = (
