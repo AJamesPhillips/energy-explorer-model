@@ -2,7 +2,7 @@ import { DataArray } from "wikisim-core/data/values/DataArray"
 import { H3CellIdCoordinate } from "wikisim-core/data/values/H3CellIdCoordinate"
 import { HourlyDatetimeCoordinate } from "wikisim-core/data/values/HourlyDatetimeCoordinate"
 import { clamp } from "wikisim-core/utils/clamp"
-import { load_data } from "../fetch"
+import { fetch_data } from "../fetch"
 
 
 export interface IndicesMix
@@ -18,7 +18,7 @@ export type AverageCapacityFactorArray = DataArray<number, [H3CellIdCoordinate<"
 
 export function load_capacity_factor_data(data_path: string, name: string): Promise<HourlyCapacityFactorArray>
 {
-    return load_data(data_path, response =>
+    return fetch_data(data_path, response =>
     {
         return response.text().then(csv_text =>
             parse_csv_text_as_capacity_factor_data(csv_text, name, data_path)

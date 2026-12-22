@@ -1,4 +1,4 @@
-import { load_data } from "../../fetch"
+import { fetch_data } from "../../fetch"
 
 
 export async function get_uk_land_coverage_by_h3r5()
@@ -33,7 +33,7 @@ async function process_land_coverage(data_path: string): Promise<LandH3Cell[]>
         }))
     }
 
-    return load_data(data_path, response => response.json().then(destructure_parsed_json))
+    return fetch_data(data_path, response => response.json().then(destructure_parsed_json))
 }
 
 export type SimplifiedLandAreaType = (

@@ -1,6 +1,6 @@
 import { expect } from "chai"
 
-import { configure_data_source, get_data_source_url, load_data } from "./fetch"
+import { configure_data_source, fetch_data, get_data_source_url } from "./fetch"
 import { load_UK_demand_GW_2018 } from "./power_demand/uk"
 
 
@@ -61,7 +61,7 @@ describe("configure_data_source", () =>
 })
 
 
-describe("load_data", () =>
+describe("fetch_data", () =>
 {
     // Skipping this test as it seems brittle due to caching
     it.skip("should parse each URL once and return the cached result for repeated loads", async () =>
@@ -75,8 +75,8 @@ describe("load_data", () =>
             return response.text().then(text => text.length)
         }
 
-        const first = await load_data(path, parse)
-        const second = await load_data(path, parse)
+        const first = await fetch_data(path, parse)
+        const second = await fetch_data(path, parse)
 
         expect(second).equals(first)
         expect(parse_count).equals(1)

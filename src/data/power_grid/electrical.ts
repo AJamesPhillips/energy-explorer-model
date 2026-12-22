@@ -1,9 +1,9 @@
+import { fetch_text } from "../fetch"
 import { CellularElectricalGrid, DistributionGridConfig } from "../power_balance/interface"
 import { latlon_to_from_cell_h3r4 } from "../power_balance/latlon_to_from_cell"
 import { modify_grid } from "../power_balance/modify_grid"
 import { parse_cellular_grid_csv_data } from "../power_balance/parse_data"
 import { PairedId, paired_h3r4_cell_id } from "../utils/h3_cell_pairs"
-import { load_text } from "../fetch"
 
 
 interface ConnectionInfo
@@ -24,9 +24,9 @@ const distribution_grid_config: DistributionGridConfig = {
 export async function load_uk_electricity_grid(): Promise<UKElectricalGrid>
 {
     let uk_grid: CellularElectricalGrid = parse_cellular_grid_csv_data({
-        buses: await load_text("power_grid/uk/h3r4/buses.csv"),
-        ac_lines: await load_text("power_grid/uk/h3r4/lines.csv"),
-        dc_links: await load_text("power_grid/uk/h3r4/links.csv"),
+        buses: await fetch_text("power_grid/uk/h3r4/buses.csv"),
+        ac_lines: await fetch_text("power_grid/uk/h3r4/lines.csv"),
+        dc_links: await fetch_text("power_grid/uk/h3r4/links.csv"),
     }, latlon_to_from_cell_h3r4.neighbour_cell_ids, distribution_grid_config)
 
     uk_grid = modify_grid(uk_grid)

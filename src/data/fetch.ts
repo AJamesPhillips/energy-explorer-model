@@ -55,7 +55,7 @@ export function get_data_source_url(path: string): string
 // Keyed by full URL so that reconfiguring the data source never returns stale data.
 const cache = new Map<string, Promise<unknown>>()
 
-export async function load_data<T>(path: string, parse: (response: Response) => Promise<T>): Promise<T>
+export async function fetch_data<T>(path: string, parse: (response: Response) => Promise<T>): Promise<T>
 {
     const url = get_data_source_url(path)
     let promise = cache.get(url) as Promise<T> | undefined
@@ -74,13 +74,13 @@ export async function load_data<T>(path: string, parse: (response: Response) => 
 }
 
 
-export function load_json(path: string): Promise<unknown>
+export function fetch_json<T>(path: string): Promise<T>
 {
-    return load_data(path, response => response.json())
+    return fetch_data(path, response => response.json() as Promise<T>)
 }
 
 
-export function load_text(path: string): Promise<string>
+export function fetch_text(path: string): Promise<string>
 {
-    return load_data(path, response => response.text())
+    return fetch_data(path, response => response.text())
 }
