@@ -5,8 +5,8 @@ import { extname, resolve, sep } from "node:path"
 import { fileURLToPath } from "node:url"
 
 
-const DATA_ROOT = resolve(fileURLToPath(new URL("../../data", import.meta.url)))
-const URL_PREFIX = "/data/"
+const PREFIX = "/data/"
+const DATA_ROOT = resolve(fileURLToPath(new URL("../.." + PREFIX, import.meta.url)))
 
 const CONTENT_TYPES: Record<string, string> = {
     ".csv": "text/csv; charset=utf-8",
@@ -41,7 +41,7 @@ export function start_data_server(): Promise<DataServer>
         {
             const { port } = server.address() as AddressInfo
             resolve_promise({
-                base_url: `http://127.0.0.1:${port}${URL_PREFIX}`,
+                base_url: `http://127.0.0.1:${port}${PREFIX}`,
                 close: () => close_server(server),
             })
         })
@@ -68,7 +68,7 @@ async function handle_request(request: IncomingMessage, response: ServerResponse
     }
 
     const { pathname } = new URL(request.url ?? "/", "http://localhost")
-    if (!pathname.startsWith(URL_PREFIX))
+    if (!pathname.startsWith(PREFIX))
     {
         return send(response, 404, "Not found")
     }
@@ -76,7 +76,7 @@ async function handle_request(request: IncomingMessage, response: ServerResponse
     let relative_path: string
     try
     {
-        relative_path = decodeURIComponent(pathname.slice(URL_PREFIX.length))
+        relative_path = decodeURIComponent(pathname.slice(PREFIX.length))
     }
     catch
     {

@@ -1,42 +1,54 @@
-let base_url: string | undefined
+let base_path_or_url: string | undefined
 
 /**
  * Set once by the host (demo, tests, or an application embedding this repo).
- * `base_url` is the absolute URL of the data root, i.e. the folder containing
- * `power_demand/`, `power_grid/` etc.
+ * `base_path` is the relative path to the data root,
+ * e.g. `data/` on https://example.com/some/sim/v1/data/ where the application
+ * is hosted at https://example.com/some/sim/v1/
+ *
+ * And when running in node it is a URL to
+ * the data root being served from the local filesystem e.g.
+ * http://localhost:5432/data/
  */
-export function configure_data_source({ base_url: url }: { base_url: string }): void
+export function configure_data_source(args: { base_path_or_url: string }): void
 {
-    let parsed: URL | undefined
+    base_path_or_url = args.base_path_or_url
+
+    if (base_path_or_url.startsWith("/"))
+    {
+        console.log(`base_path_or_url starts with "/": ${base_path_or_url}.  Would suggest configuring it as a relative path like "data/" instead to allow for easier deployment on different hosts / host directories.`)
+    }
+
+    // If it's a URL, parse it and check it's valid
     try
     {
-        parsed = new URL(url)
+        const parsed = new URL(base_path_or_url)
+        base_path_or_url = parsed.href
     }
     catch
     {
-        parsed = undefined
+        // Assume it is a relative path and leave it as is
     }
 
-    if (!parsed || !url.endsWith("/"))
+    if (!base_path_or_url.endsWith("/"))
     {
-        throw new Error(`base_url must be an absolute URL ending with "/" but got "${url}"`)
+        throw new Error(`base_path_or_url must be a path or an absolute URL ending with "/" but got "${base_path_or_url}"`)
     }
-    base_url = url
 }
 
 
 export function get_data_source_url(path: string): string
 {
-    if (base_url === undefined)
+    if (base_path_or_url === undefined)
     {
         throw new Error("Data source not configured: call configure_data_source() first")
     }
 
     if (path.startsWith("/"))
     {
-        throw new Error(`Data path must be relative to the data source ${base_url} but got "${path}"`)
+        throw new Error(`Data path must be relative to the data source ${base_path_or_url} but got "${path}"`)
     }
-    return new URL(path, base_url).href
+    return base_path_or_url + path
 }
 
 

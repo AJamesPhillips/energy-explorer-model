@@ -20,7 +20,7 @@ export const mochaHooks = {
     async beforeAll()
     {
         data_server = await start_data_server()
-        configure_data_source({ base_url: data_server.base_url })
+        configure_data_source({ base_path_or_url: data_server.base_url })
     },
     async afterAll()
     {

@@ -14,21 +14,43 @@ describe("configure_data_source", () =>
     })
     after(() =>
     {
-        configure_data_source({ base_url: original_base_url })
+        configure_data_source({ base_path_or_url: original_base_url })
     })
 
-    it("should resolve relative data paths against the configured base_url", () =>
+    it("should resolve relative data paths against the configured absolute URL", () =>
     {
-        configure_data_source({ base_url: "https://example.com/energy-sim/public/" })
+        configure_data_source({ base_path_or_url: "https://example.com/energy-sim/public/" })
 
         expect(get_data_source_url("power_demand/uk/2018_hourly_demand_GW.csv"))
             .equals("https://example.com/energy-sim/public/power_demand/uk/2018_hourly_demand_GW.csv")
     })
 
-    it("should reject a base_url without a trailing slash", () =>
+    it("should resolve data paths against a relative base path", () =>
     {
-        expect(() => configure_data_source({ base_url: "https://example.com/energy-sim/public" }))
-            .to.throw(/absolute URL ending with "\/"/)
+        configure_data_source({ base_path_or_url: "data/" })
+
+        expect(get_data_source_url("power_demand/uk/2018_hourly_demand_GW.csv"))
+            .equals("data/power_demand/uk/2018_hourly_demand_GW.csv")
+    })
+
+    it("should resolve data paths against a root-relative base path", () =>
+    {
+        configure_data_source({ base_path_or_url: "/sim/v1/data/" })
+
+        expect(get_data_source_url("power_demand/uk/2018_hourly_demand_GW.csv"))
+            .equals("/sim/v1/data/power_demand/uk/2018_hourly_demand_GW.csv")
+    })
+
+    it("should reject an absolute URL base without a trailing slash", () =>
+    {
+        expect(() => configure_data_source({ base_path_or_url: "https://example.com/energy-sim/public" }))
+            .to.throw(/path or an absolute URL ending with "\/"/)
+    })
+
+    it("should reject a relative base path without a trailing slash", () =>
+    {
+        expect(() => configure_data_source({ base_path_or_url: "data" }))
+            .to.throw(/path or an absolute URL ending with "\/"/)
     })
 
     it("should reject data paths which start with a slash", () =>
