@@ -7,19 +7,19 @@ import { load_UK_demand_GW_2018 } from "./power_demand/uk"
 describe("configure_data_source", () =>
 {
     // The root hook in src/test/setup.js configures the data source for the whole run, so restore it after each test.
-    let original_base_url: string
+    let original_base_uri: string
     before(() =>
     {
-        original_base_url = get_data_source_url("")
+        original_base_uri = get_data_source_url("")
     })
     after(() =>
     {
-        configure_data_source({ base_path_or_url: original_base_url })
+        configure_data_source({ base_uri: original_base_uri })
     })
 
     it("should resolve relative data paths against the configured absolute URL", () =>
     {
-        configure_data_source({ base_path_or_url: "https://example.com/energy-sim/public/" })
+        configure_data_source({ base_uri: "https://example.com/energy-sim/public/" })
 
         expect(get_data_source_url("power_demand/uk/2018_hourly_demand_GW.csv"))
             .equals("https://example.com/energy-sim/public/power_demand/uk/2018_hourly_demand_GW.csv")
@@ -27,7 +27,7 @@ describe("configure_data_source", () =>
 
     it("should resolve data paths against a relative base path", () =>
     {
-        configure_data_source({ base_path_or_url: "data/" })
+        configure_data_source({ base_uri: "data/" })
 
         expect(get_data_source_url("power_demand/uk/2018_hourly_demand_GW.csv"))
             .equals("data/power_demand/uk/2018_hourly_demand_GW.csv")
@@ -35,7 +35,7 @@ describe("configure_data_source", () =>
 
     it("should resolve data paths against a root-relative base path", () =>
     {
-        configure_data_source({ base_path_or_url: "/sim/v1/data/" })
+        configure_data_source({ base_uri: "/sim/v1/data/" })
 
         expect(get_data_source_url("power_demand/uk/2018_hourly_demand_GW.csv"))
             .equals("/sim/v1/data/power_demand/uk/2018_hourly_demand_GW.csv")
@@ -43,13 +43,13 @@ describe("configure_data_source", () =>
 
     it("should reject an absolute URL base without a trailing slash", () =>
     {
-        expect(() => configure_data_source({ base_path_or_url: "https://example.com/energy-sim/public" }))
+        expect(() => configure_data_source({ base_uri: "https://example.com/energy-sim/public" }))
             .to.throw(/path or an absolute URL ending with "\/"/)
     })
 
     it("should reject a relative base path without a trailing slash", () =>
     {
-        expect(() => configure_data_source({ base_path_or_url: "data" }))
+        expect(() => configure_data_source({ base_uri: "data" }))
             .to.throw(/path or an absolute URL ending with "\/"/)
     })
 

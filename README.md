@@ -82,12 +82,14 @@ loading any scenario:
 ```ts
 import { configure_data_source } from "./src/data/fetch"
 
-configure_data_source({ base_path_or_url: "data/" })
+configure_data_source({ base_uri: "data/" })
 ```
 
-`base_path_or_url` must a path or URL ending with `/`. Loaders then use paths such as
+`base_uri` must be a URL ending with `/`.  It can be a relative URL (a path) like
+`data/` or an absolute URL like `https://example.com/energy-sim/public/data/`.
+Loaders then use paths such as
 `power_demand/uk/2018_hourly_demand_GW.csv`, which would resolve to
-`data/power_demand/uk/2018_hourly_demand_GW.csv`
+`data/power_demand/uk/2018_hourly_demand_GW.csv` (when the base_uri is `"data/"`)
 
 
 ## 3. Model (`src/model/`)

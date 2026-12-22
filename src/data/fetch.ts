@@ -1,4 +1,4 @@
-let base_path_or_url: string | undefined
+let base_uri: string | undefined
 
 /**
  * Set once by the host (demo, tests, or an application embedding this repo).
@@ -10,45 +10,45 @@ let base_path_or_url: string | undefined
  * the data root being served from the local filesystem e.g.
  * http://localhost:5432/data/
  */
-export function configure_data_source(args: { base_path_or_url: string }): void
+export function configure_data_source(args: { base_uri: string }): void
 {
-    base_path_or_url = args.base_path_or_url
+    base_uri = args.base_uri
 
-    if (base_path_or_url.startsWith("/"))
+    if (base_uri.startsWith("/"))
     {
-        console.log(`base_path_or_url starts with "/": ${base_path_or_url}.  Would suggest configuring it as a relative path like "data/" instead to allow for easier deployment on different hosts / host directories.`)
+        console.log(`base_uri starts with "/": ${base_uri}, instead if a relative path like "data/" is used it would allow you to change the host origin and path without needing to change this config.`)
     }
 
     // If it's a URL, parse it and check it's valid
     try
     {
-        const parsed = new URL(base_path_or_url)
-        base_path_or_url = parsed.href
+        const parsed = new URL(base_uri)
+        base_uri = parsed.href
     }
     catch
     {
         // Assume it is a relative path and leave it as is
     }
 
-    if (!base_path_or_url.endsWith("/"))
+    if (!base_uri.endsWith("/"))
     {
-        throw new Error(`base_path_or_url must be a path or an absolute URL ending with "/" but got "${base_path_or_url}"`)
+        throw new Error(`base_uri must be a path or an absolute URL ending with "/" but got "${base_uri}"`)
     }
 }
 
 
 export function get_data_source_url(path: string): string
 {
-    if (base_path_or_url === undefined)
+    if (base_uri === undefined)
     {
         throw new Error("Data source not configured: call configure_data_source() first")
     }
 
     if (path.startsWith("/"))
     {
-        throw new Error(`Data path must be relative to the data source ${base_path_or_url} but got "${path}"`)
+        throw new Error(`Data path must be relative to the data source ${base_uri} but got "${path}"`)
     }
-    return base_path_or_url + path
+    return base_uri + path
 }
 
 

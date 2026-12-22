@@ -10,7 +10,7 @@ async function demo()
     const data_server = await start_data_server()
     try
     {
-        configure_data_source({ base_path_or_url: data_server.base_url })
+        configure_data_source({ base_uri: data_server.base_url })
 
         const scenario = await uk_2019_summer_2wks()
         const user_actions = no_plan
